@@ -86054,7 +86054,7 @@ A.L3.prototype={
 pc(a,b){return this.a0c(a,b)},
 a0c(a,b){var s=0,r=A.B(t.H),q=this,p,o,n,m,l
 var $async$pc=A.C(function(c,d){if(c===1)return A.y(d,r)
-for(;;)switch(s){case 0:o=A.ek("http://127.0.0.1:10101/v1/auth/login")
+for(;;)switch(s){case 0:o=A.ek("https://agent009.tail49e2f2.ts.net/v1/auth/login")
 n=t.N
 m=A.a1(["Content-Type","application/json"],n,n)
 s=2
@@ -86075,7 +86075,7 @@ aju(a){var s=0,r=A.B(t.H),q=this,p,o,n
 var $async$tX=A.C(function(b,c){if(b===1)return A.y(c,r)
 for(;;)switch(s){case 0:o=t.N
 s=2
-return A.q(A.atx(A.ek("http://127.0.0.1:10101/v1/auth/me"),A.a1(["Authorization","Bearer "+a],o,o)).vv(B.jN),$async$tX)
+return A.q(A.atx(A.ek("https://agent009.tail49e2f2.ts.net/v1/auth/me"),A.a1(["Authorization","Bearer "+a],o,o)).vv(B.jN),$async$tX)
 case 2:n=c
 if(n.b!==200)throw A.f(A.dc("Session invalid or expired"))
 p=B.a2.ig(A.GA(A.Gn(n.e)).ea(n.w),null)
